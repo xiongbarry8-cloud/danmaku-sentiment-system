@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+.env
+*.venv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pipeline runtime
+.pipeline_pids.json
+
+# Test data (large JSONL files)
+test.jsonl
+test_backup.jsonl
+*.jsonl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hive warehouse data files (keep directory structure, ignore parquet data)
+hive_warehouse/**/*.parquet
+
+# Model cache
+.cache/
+
+# Logs
+*.log
+logs/
+
+# Conda
+*.tar.bz2
+
+# Credentials
+*.secret
+.env.local

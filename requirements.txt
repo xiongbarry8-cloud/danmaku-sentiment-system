@@ -1,0 +1,32 @@
+# ============================================================
+# 实时弹幕情感分析与运营监控系统 — Python 依赖
+# ============================================================
+
+# --- Kafka ---
+kafka-python>=2.0.2
+
+# --- MySQL ---
+pymysql>=1.1.0
+DBUtils>=3.0.0
+
+# --- PyFlink (课程报告核心，Java 8/11 环境强制) ---
+apache-flink>=1.18.0
+apache-flink-libraries>=1.18.0
+
+# --- Hive 模拟 (Parquet) ---
+pyarrow>=14.0.0
+pandas>=2.0.0
+
+# --- Selenium 爬虫 ---
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# --- NLP ---
+jieba>=0.42.1
+torch>=2.0.0
+transformers>=4.35.0
+
+# --- Dashboard ---
+streamlit>=1.28.0
+wordcloud>=1.9.0
+matplotlib>=3.7.0
